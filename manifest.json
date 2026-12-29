@@ -1,0 +1,29 @@
+{
+  "apiVersion": "1",
+  "languages": [],
+  "scopes": [
+    { "name": "me.name", "reason": "Show who is signed in" },
+    { "name": "me.profile", "reason": "Show the avatar of the user" },
+    { "name": "me.recency", "reason": "Show the recency of the user" },
+    { "name": "club.read", "reason": "Show the club and its airfields" },
+    { "name": "day.read", "reason": "Show the date and airfield of the day" },
+    { "name": "fleet.read", "reason": "Show the aircraft of the club" },
+    { "name": "flights.current", "identity": ["pseudonym", "full"], "reason": "Show the flights of the open day" },
+    { "name": "flights.view", "identity": ["pseudonym", "full"], "reason": "Show the flights of the club in a period" },
+    { "name": "flights.own", "identity": ["pseudonym", "full"], "reason": "Show the own flights of the user in a period" },
+    { "name": "flights.subscribe", "identity": ["pseudonym", "full"], "reason": "Show flights live while they change" },
+    { "name": "signups.current", "identity": ["pseudonym", "full"], "reason": "Show who signed up for the day" },
+    { "name": "signups.view", "identity": ["pseudonym", "full"], "reason": "Show who signed up on a date" },
+    { "name": "members.names", "reason": "Show member names" },
+    { "name": "members.contact", "reason": "Show member e-mail and phone" }
+  ],
+  "permissions": [{ "name": "clipboard-write", "reason": "Copy text to the clipboard from the Iframe tab" }],
+  "slot": {
+    "name": "menu.page",
+    "title": { "*": "Boilerplate inspector" },
+    "menuTitle": { "*": "Inspector" }
+  },
+  "config": [
+    { "field": "greeting", "name": "Greeting", "input_type": "text", "required": false, "extra": "Shown as the configuration answer of the application admin" }
+  ]
+}
